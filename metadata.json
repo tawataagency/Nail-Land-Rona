@@ -1,0 +1,8 @@
+{
+  "name": "نیل لند رونا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نیل لند رونا— فروش تخصصی انواع لوازم و تجهیزات ناخن",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
